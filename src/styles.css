@@ -63,7 +63,7 @@ h1 em{font-style:normal;color:var(--accent)}
 
 /* white sheet */
 .sheet{background:var(--paper);position:relative;padding:0 var(--pad);border-radius:32px 32px 0 0;margin-top:-56px}
-.q{max-width:1320px;margin:0 auto;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,7vw,120px);padding:clamp(64px,8vw,112px) 0;border-top:1px solid var(--rule)}
+.q{max-width:1320px;margin:0 auto;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(32px,6vw,96px);padding:clamp(64px,8vw,112px) 0;border-top:1px solid var(--rule)}
 .q:first-child{border-top:0}
 .q-side{align-self:start;position:sticky;top:112px}
 .q-index{font-size:14px;color:var(--text-2);margin-bottom:14px;letter-spacing:.02em}
@@ -89,15 +89,15 @@ h2{font-size:clamp(22px,2.1vw,29px);line-height:1.22;letter-spacing:-.025em}
 .proj p+p{margin-top:12px}
 .gh-line{font-size:15px!important;color:var(--text-2)!important;overflow-wrap:anywhere}
 .gh-line .link{display:inline;margin:0;font-weight:500;color:var(--ink);padding-bottom:1px;overflow-wrap:anywhere}
-.pref{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0}
-.pref div{padding:10px 20px;border-radius:999px;border:1px solid var(--rule);background:var(--paper);font-size:15px}
+.pref{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0}
+.pref div{padding:7px 14px;border-radius:999px;border:1px solid var(--rule);background:var(--paper);font-size:14px;white-space:nowrap}
 .pref .on{background:var(--ink);color:var(--on-dark);border-color:var(--ink)}
 .link{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-size:16px;font-weight:500;text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:2px}
 .link:hover{border-color:var(--accent);box-shadow:0 1px 0 var(--accent)}
 
 /* tools */
-.tools{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin:22px 0;font-family:Switzer,sans-serif;font-weight:500;font-size:15px}
-.tools li{padding:8px 18px;border-radius:999px;background:var(--paper);border:1px solid var(--rule)}
+.tools{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:22px 0;font-family:Switzer,sans-serif;font-weight:500;font-size:14px}
+.tools li{padding:7px 12px;border-radius:999px;background:var(--paper);border:1px solid var(--rule);white-space:nowrap}
 .tools li.fav{background:var(--ink);color:var(--on-dark);border-color:var(--ink)}
 .tools li.fav::after{content:" · favourite";color:var(--accent)}
 
